@@ -1,0 +1,28 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Fileref BIN assigned to ./binmat.bin.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref bin (/tmp/work/binmat.bin)
+NOTE: DATA _null_ completed. Output written to fileref bin (/tmp/work/binmat.bin)
+NOTE: DATA filecheck
+
+Binary file: bin
+Size (bytes): 
+
+NOTE: Wrote filecheck (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA floats
+
+
+NOTE: Wrote floats (20 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+

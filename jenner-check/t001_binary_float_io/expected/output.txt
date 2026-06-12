@@ -1,0 +1,10 @@
+                               Sum of 1..20 = 210 (same values serialized to binmat.bin)                                
+
+                                                  The MEANS Procedure
+
+ Variable             Sum        N
+ ---------------------------------
+ var          210.0000000       20
+ ---------------------------------
+
+

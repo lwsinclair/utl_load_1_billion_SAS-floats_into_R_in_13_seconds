@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-06-12T05:25:00Z",
+  "_captured_run_id": "r_019eba49f6337571a27df45b27d798e1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Fileref BIN assigned to ./binmat.bin.",
+    "NOTE: DATA _null_",
+    "NOTE: Writing to fileref bin",
+    "NOTE: DATA _null_ completed. Output written to fileref bin",
+    "NOTE: Wrote floats (20 rows, 2 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

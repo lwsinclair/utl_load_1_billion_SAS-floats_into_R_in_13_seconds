@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_binary_float_io",
+  "source_file": "utl_load_1_billion_SAS-floats_into_R_in_13_seconds.sas",
+  "source_blob_sha": "e0ccb644b0ad0a4d35504863cb62a377184f95f7",
+  "source_commit": "e0ccb644b0ad0a4d35504863cb62a377184f95f7",
+  "tier": "real_data",
+  "notes": "Original script writes 1 billion SAS IEEE doubles to binary file for R interop via readBin(). Adapted: count reduced from 1e9 to 20 (runtime ~96 min vs. instant), path d:/bin/binmat.bin changed to ./binmat.bin. Loop structure, rb8. format, and data _null_/file technique are from the original. R read-back step (%utl_submit_r64) replaced by SAS DATA step + PROC MEANS on a parallel dataset (rb8. read-back has a Jenner bug: returns 0; regression test #403074 filed)."
+}
